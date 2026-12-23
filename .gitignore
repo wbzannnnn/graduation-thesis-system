@@ -1,0 +1,37 @@
+# 工作站配置、日志、编译产物和本地备份
+**/.vs/
+**/.idea/
+**/.claude/
+**/.vscode/
+*.zip
+*.backup
+*.log
+*.bak
+*.tsbuildinfo
+logs/
+node_modules/
+target/
+dist/
+.env
+.env.*
+!.env.example
+/graduation-thesis-backend/src/main/resources/application.properties
+/graduation-thesis-backend/src/main/resources/application-local.*
+/graduation-thesis-backend/*.sql
+# 旧的本机诊断笔记、绝对路径脚本与个人数据库配置
+/setup-database.sql
+/recreate-login.sql
+/recreate-db.sql
+/fix-collation.sql
+/check-encoding.sql
+/run-backend.ps1
+/测试登录接口.ps1
+/测试登录接口.md
+/检查SQLServer.md
+/项目环境与版本信息.md
+/登录问题排查.md
+/完整启动步骤.md
+/启动指南.md
+/修复说明.md
+/重启服务说明.md
+/系统功能清单.md
